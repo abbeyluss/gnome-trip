@@ -11,3 +11,4 @@ Frontend build by Emma with React, JavaScript, and Figma
 
 ![homepage](images/screenshot1.png)
 ![playlist](images/screenshot2.png)
+![spotify](images/screenshot3.png)
