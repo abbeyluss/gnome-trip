@@ -10,5 +10,5 @@ Backend built by Abbey and Bella with the Spotify API, Python, and Flask
 Frontend build by Emma with React, JavaScript, and Figma
 
 ![homepage](images/screenshot1.png)
-![playlist](images/screenshot2.png)
-![spotify](images/screenshot3.png)
+![playlist](images/screenshot4.png)
+![spotify](images/screenshot5.png)
